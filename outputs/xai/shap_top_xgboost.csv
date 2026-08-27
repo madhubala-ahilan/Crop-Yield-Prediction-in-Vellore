@@ -1,0 +1,16 @@
+feature,shap_importance
+crop_avg_log_yield,1.0718488
+year_num,0.05798377
+crop_enc,0.043829165
+area,0.033902008
+area_x_soil_water,0.010407972
+log_area,0.008326586
+apr,0.005958586
+annual_wind_speed,0.0054807225
+season_rain_ratio,0.005082625
+season_temp_avg,0.004482412
+season_wind_speed,0.0039591156
+jul,0.0035937387
+season_rainfall_mm,0.0033366457
+jan,0.0033243573
+season_humidity_avg,0.0030743936

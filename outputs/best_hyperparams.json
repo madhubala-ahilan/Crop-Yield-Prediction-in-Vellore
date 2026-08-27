@@ -1,0 +1,71 @@
+{
+  "params": {
+    "RF": {
+      "n_estimators": 500,
+      "max_depth": 19,
+      "min_samples_leaf": 1,
+      "max_features": 0.9906312925843238,
+      "n_jobs": -1,
+      "random_state": 42
+    },
+    "ET": {
+      "n_estimators": 150,
+      "max_depth": 24,
+      "min_samples_leaf": 1,
+      "max_features": 0.9463096044821453,
+      "n_jobs": -1,
+      "random_state": 42
+    },
+    "HGB": {
+      "max_iter": 300,
+      "learning_rate": 0.17254716573280354,
+      "max_depth": 10,
+      "l2_regularization": 0.03757059713802647,
+      "max_leaf_nodes": 22,
+      "random_state": 42
+    },
+    "GB": {
+      "n_estimators": 500,
+      "learning_rate": 0.01689627189515647,
+      "max_depth": 8,
+      "subsample": 0.684850116823113,
+      "min_samples_leaf": 5,
+      "random_state": 42
+    },
+    "XGB": {
+      "n_estimators": 300,
+      "learning_rate": 0.1377590509178705,
+      "max_depth": 9,
+      "subsample": 0.9500332220464601,
+      "colsample_bytree": 0.9982392740470887,
+      "reg_alpha": 0.01513638077560373,
+      "reg_lambda": 0.01817746054143821,
+      "n_jobs": -1,
+      "random_state": 42,
+      "verbosity": 0,
+      "tree_method": "hist"
+    },
+    "LGB": {
+      "n_estimators": 250,
+      "learning_rate": 0.050401796237470514,
+      "num_leaves": 83,
+      "max_depth": 10,
+      "subsample": 0.7760975920640389,
+      "colsample_bytree": 0.9383151267972896,
+      "reg_alpha": 0.12128446358612167,
+      "reg_lambda": 0.12025786488017322,
+      "min_child_samples": 5,
+      "n_jobs": -1,
+      "random_state": 42,
+      "verbose": -1
+    }
+  },
+  "cv_r2_orig": {
+    "RF": 0.9616,
+    "ET": 0.9746,
+    "HGB": 0.8585,
+    "GB": 0.9792,
+    "XGB": 0.9715,
+    "LGB": 0.9622
+  }
+}

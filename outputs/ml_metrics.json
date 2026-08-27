@@ -1,0 +1,72 @@
+[
+  {
+    "model": "Random Forest",
+    "R2_log": 0.9825,
+    "R2": 0.9835,
+    "RMSE": 245.39,
+    "MAE": 41.07,
+    "MAPE_mean": 32.7,
+    "MAPE_median": 15.8,
+    "train_time_s": 5.03
+  },
+  {
+    "model": "Extra Trees",
+    "R2_log": 0.9815,
+    "R2": 0.9823,
+    "RMSE": 254.48,
+    "MAE": 43.09,
+    "MAPE_mean": 34.0,
+    "MAPE_median": 16.4,
+    "train_time_s": 1.0
+  },
+  {
+    "model": "HistGradientBoosting",
+    "R2_log": 0.9647,
+    "R2": 0.7917,
+    "RMSE": 873.03,
+    "MAE": 108.32,
+    "MAPE_mean": 44.0,
+    "MAPE_median": 18.7,
+    "train_time_s": 5.86
+  },
+  {
+    "model": "Gradient Boosting",
+    "R2_log": 0.9818,
+    "R2": 0.988,
+    "RMSE": 209.9,
+    "MAE": 38.36,
+    "MAPE_mean": 34.5,
+    "MAPE_median": 17.1,
+    "train_time_s": 11.79
+  },
+  {
+    "model": "XGBoost",
+    "R2_log": 0.9805,
+    "R2": 0.9836,
+    "RMSE": 244.72,
+    "MAE": 40.52,
+    "MAPE_mean": 35.5,
+    "MAPE_median": 18.2,
+    "train_time_s": 0.63
+  },
+  {
+    "model": "LightGBM",
+    "R2_log": 0.9803,
+    "R2": 0.9854,
+    "RMSE": 231.19,
+    "MAE": 37.67,
+    "MAPE_mean": 37.6,
+    "MAPE_median": 20.5,
+    "train_time_s": 0.5
+  },
+  {
+    "model": "OOF Stacking",
+    "R2_log": 0.9822,
+    "R2": 0.9881,
+    "RMSE": 209.03,
+    "MAE": 36.14,
+    "MAPE_mean": 33.3,
+    "MAPE_median": 16.5,
+    "train_time_s": 133.93
+  }
+]

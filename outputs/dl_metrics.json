@@ -1,0 +1,32 @@
+[
+  {
+    "model": "LSTM-Attention (avg)",
+    "R2_log": 0.913,
+    "R2": 0.6364,
+    "RMSE": 1084.5,
+    "MAE": 153.06,
+    "MAPE_mean": 75.4,
+    "MAPE_median": 48.9,
+    "train_time_s": 40.14
+  },
+  {
+    "model": "CNN-LSTM (avg)",
+    "R2_log": 0.9138,
+    "R2": 0.926,
+    "RMSE": 489.21,
+    "MAE": 59.76,
+    "MAPE_mean": 97.2,
+    "MAPE_median": 45.1,
+    "train_time_s": 31.39
+  },
+  {
+    "model": "GRU (avg)",
+    "R2_log": 0.9187,
+    "R2": 0.6551,
+    "RMSE": 1056.19,
+    "MAE": 144.26,
+    "MAPE_mean": 66.4,
+    "MAPE_median": 46.0,
+    "train_time_s": 28.49
+  }
+]
